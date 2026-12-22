@@ -1,4 +1,4 @@
-// Classroom Home: an Apple TV–style home screen for a classroom display. This file holds the screen
+// IFTV: an Apple TV–style home screen for a classroom display. This file holds the screen
 // that is showing (Home, Settings or Standby), whatever is open on top of it, and the remote's keys.
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { ControlCenter, InputsSheet } from './ControlCenter.tsx';

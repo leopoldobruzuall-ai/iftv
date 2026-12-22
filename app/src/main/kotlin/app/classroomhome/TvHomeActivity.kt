@@ -42,8 +42,8 @@ import java.util.concurrent.Executors
 private val HOST = webHost("engine") // shared with Infly Engine, so both see the same wallpaper
 
 /**
- * Classroom Home's home screen: the Apple TV–style web UI in assets/engine/index.html, with a
- * small JavaScript bridge (window.ClassroomHome) to list, open and manage the real apps. If the
+ * IFTV's home screen: the Apple TV–style web UI in assets/engine/index.html, with a
+ * small JavaScript bridge (window.IFTV) to list, open and manage the real apps. If the
  * page doesn't start, or its renderer keeps crashing, the classic native screen takes over, so
  * the display is never stuck on a blank Home.
  */
@@ -105,7 +105,7 @@ class TvHomeActivity : Activity() {
     private fun createWeb() {
         val w = pageView(this).fitPage()
         web = w
-        w.addJavascriptInterface(Bridge(), "ClassroomHome")
+        w.addJavascriptInterface(Bridge(), "IFTV")
         w.webViewClient = object : WebViewClient() {
             override fun shouldInterceptRequest(view: WebView, request: WebResourceRequest): WebResourceResponse? {
                 val url = request.url
@@ -391,7 +391,7 @@ class TvHomeActivity : Activity() {
                 "none" -> "No web browser is installed on the display."
                 else -> ""
             }
-            else -> return "This display can’t do that. Update Classroom Home."
+            else -> return "This display can’t do that. Update IFTV."
         }
         page(message)
         return ""

@@ -1,12 +1,12 @@
 // Infly Engine: the wallpaper app, opened from its own icon. Whatever is chosen here is what
-// Classroom Home shows; the page's own background is the preview.
+// IFTV shows; the page's own background is the preview.
 import { useEffect, useLayoutEffect } from 'react';
 import { StageCanvas, useGlass } from './Stage.tsx';
 import { ACCENTS } from './state.ts';
 import { useEngine } from './store.ts';
 import { GlassOptions, WallpaperPicker } from './Wallpapers.tsx';
 
-/** Classroom Home's WebAppActivity adds this; Done returns to the home screen. */
+/** IFTV's WebAppActivity adds this; Done returns to the home screen. */
 const host = (window as unknown as { InflyHost?: { done(): void } }).InflyHost;
 const done = () => (host ? host.done() : window.location.assign('./index.html'));
 

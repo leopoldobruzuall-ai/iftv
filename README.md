@@ -1,4 +1,4 @@
-# Classroom Home
+# IFTV
 
 An Apple TV–style home screen for the **Boxlight MimioPro 4** interactive display (and other Android 8+ classroom panels). Real Liquid Glass, a Dock, widgets, Standby, your iCloud calendars, and your iPhone, iPad or Mac as its remote. It's an ordinary Android app: no root, no firmware changes, no accounts, no tracking, and open source.
 
@@ -6,12 +6,16 @@ An Apple TV–style home screen for the **Boxlight MimioPro 4** interactive disp
 
 | | |
 |---|---|
-| **APK** | [`ClassroomHome-2.0.2.apk`](https://github.com/leopoldobruzuall-ai/classroom-home/releases/tag/v2.0.2), 4.6 MB, one file for every processor. Installs over earlier versions and keeps your settings |
-| **SHA-256** | `cc5769ea5781d3f5731e87e4a1a5271dc0052ef2d7822609120344b8b87a46a9` |
-| **Signed by** | `CN=Classroom Home`, certificate SHA-256 `37687eef740bb43f43ef8d95e68dc0683a444420e2ec901ab7435fa33a664223`, the same key as every earlier version |
+| **APK** | [`IFTV-2.1.0.apk`](https://github.com/leopoldobruzuall-ai/iftv/releases/tag/v2.1.0), 4.6 MB, one file for every processor. Installs over earlier versions and keeps your settings |
+| **SHA-256** | `2c0dc1bb5905bdf6695addc727bd91f8d3524507ba2d55f53a56242e80195da8` |
+| **Signed by** | `CN=Classroom Home`, certificate SHA-256 `37687eef740bb43f43ef8d95e68dc0683a444420e2ec901ab7435fa33a664223`, the same key as every earlier version. The name in it is the app's old one and can't change |
 | **Runs on** | Android 8.0+ (minSdk 26, targetSdk 35). The home screen needs Android System WebView 83 or newer; the CE65SG has 89 |
 
 Not made by or connected with Apple. The icons, wallpapers and glass were made for this app.
+
+## New in 2.1
+
+- **New name: IFTV**, formerly Classroom Home. It installs over earlier versions and keeps your settings and the Home button. Android's internal ID for it stays `app.classroomhome`.
 
 ## New in 2.0.2
 
@@ -41,7 +45,7 @@ Not made by or connected with Apple. The icons, wallpapers and glass were made f
 
 **From a USB drive**
 
-1. Download `ClassroomHome-2.0.2.apk` from [Releases](https://github.com/leopoldobruzuall-ai/classroom-home/releases) and copy it to a USB drive (FAT32 or exFAT) and plug it into the display.
+1. Download `IFTV-2.1.0.apk` from [Releases](https://github.com/leopoldobruzuall-ai/iftv/releases) and copy it to a USB drive (FAT32 or exFAT) and plug it into the display.
 2. Open the display's file manager and tap the APK.
 3. If Android asks, tap **Settings**, turn on **Allow from this source**, and go back.
 4. Tap **Install**.
@@ -51,14 +55,14 @@ If the install is blocked or that switch is missing, your school's device manage
 **With ADB**, if developer options are on:
 
 ```bash
-adb install -r ClassroomHome-2.0.2.apk
+adb install -r IFTV-2.1.0.apk
 ```
 
 ## 2. Make it Home, and go back
 
-Installing never takes over the Home button by itself. If you already use Classroom Home as Home, updating keeps it that way.
+Installing never takes over the Home button by itself. If you already use IFTV as Home, updating keeps it that way.
 
-- **Use as Home:** **Settings → System → Use as Home**, then pick Classroom Home in Android's own dialog. If nothing asks, the display's management keeps its own launcher, and Classroom Home still works as a normal app.
+- **Use as Home:** **Settings → System → Use as Home**, then pick IFTV in Android's own dialog. If nothing asks, the display's management keeps its own launcher, and IFTV still works as a normal app.
 - **Go back:** **Settings → System → Stop Using as Home** returns the Home button to the original launcher. Uninstalling does too.
 - **Just look at the original:** it's listed in **Settings → System**, and on Home as its own tile.
 
@@ -98,7 +102,7 @@ Good to know:
 - What you send isn't encrypted, so others on that Wi‑Fi could read it. Keep private things out. Every command is signed with a key that never travels over the network, so listening in isn't enough to control the display.
 - If the display's address changes, scan again.
 - Android doesn't let an app come back over another one unless you allow it. **Work Over Other Apps** asks for that on Android's own page.
-- **AirPlay** is handled by the display's own receiver (EShare or CleverShare on the CE65SG). Classroom Home opens it for you.
+- **AirPlay** is handled by the display's own receiver (EShare or CleverShare on the CE65SG). IFTV opens it for you.
 - AirDrop, Handoff, the shared clipboard and Reminders aren't open to Android, so no app can offer them.
 
 ## 5. Calendars
@@ -108,7 +112,7 @@ Good to know:
 - **Calendar link** (best for a shared room): on iPhone open Calendar, tap **Calendars**, then ⓘ beside one, turn on **Public Calendar** and copy its link.
 - **Sign in to iCloud** for private calendars: make an **app-specific password** at [account.apple.com](https://account.apple.com) and type it on the display. Your normal Apple password is refused. The app-specific one is stored encrypted, sent only to iCloud over a secure connection, and can be cancelled at account.apple.com at any time.
 
-Classroom Home only reads calendars. It never changes them.
+IFTV only reads calendars. It never changes them.
 
 ## 6. Speed
 
@@ -147,6 +151,8 @@ No accounts, ads, analytics or tracking, and no Google Play services. Linking is
 ## 8. What was tested, and what wasn't
 
 **Tested 2026-12-21** on an Android 11 emulator set to the CE65SG's size (3840 × 2160 at 480 dpi) with Chromium 83, older than the display's 89.
+
+2.1.0 only changes the name. Updating from 2.0.2 to it was checked on the emulator, not on a real display.
 
 With 2.0.2: Home with the widgets first, press and hold, opening apps, arrow keys, scrolling, Settings, editing Home, Standby and swiping between its screens, recovery after the page crashes, and pressing Home repeatedly at startup. 17 page tests and 20 Android tests; lint without errors.
 
@@ -212,10 +218,10 @@ Release builds are signed with `release.jks` and `keystore.properties`, which ar
 To build without that key, make your own:
 
 ```bash
-keytool -genkeypair -keystore release.jks -storetype PKCS12 -alias classroomhome -keyalg RSA -keysize 3072 -validity 10000 -dname "CN=Classroom Home"
+keytool -genkeypair -keystore release.jks -storetype PKCS12 -alias iftv -keyalg RSA -keysize 3072 -validity 10000 -dname "CN=IFTV"
 ```
 
-Then create `keystore.properties` with `storeFile=release.jks`, `storePassword=…`, `keyAlias=classroomhome` and `keyPassword=…` (the same password).
+Then create `keystore.properties` with `storeFile=release.jks`, `storePassword=…`, `keyAlias=iftv` and `keyPassword=…` (the same password).
 
 ## 10. Where things live
 

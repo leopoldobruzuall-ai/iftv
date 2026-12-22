@@ -14,11 +14,11 @@ android {
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "app.classroomhome"
+        applicationId = "app.classroomhome" // the app's old name; changing it would make updates a separate app
         minSdk = 26 // MimioPro 4 ships Android 11 (API 30); 26 also covers older Android 8+ panels
         targetSdk = 35
-        versionCode = 9
-        versionName = "2.0.2"
+        versionCode = 10
+        versionName = "2.1.0"
     }
 
     signingConfigs {

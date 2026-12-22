@@ -14,5 +14,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "ClassroomHome"
+rootProject.name = "IFTV"
 include(":app")

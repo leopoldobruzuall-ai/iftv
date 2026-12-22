@@ -1,4 +1,4 @@
-// Everything Home can show as a tile: installed apps, the apps bundled inside Classroom Home,
+// Everything Home can show as a tile: installed apps, the apps bundled inside IFTV,
 // YouTube, web shortcuts, Android settings and the display's original home screen.
 import { shade } from './logic.ts';
 import { launch, openUrl, openWebApp, type NativeApp, type Snapshot } from './native.ts';

@@ -1,4 +1,4 @@
-// The bridge to Classroom Home's Android side (window.ClassroomHome, added by TvHomeActivity), plus a
+// The bridge to IFTV's Android side (window.IFTV, added by TvHomeActivity), plus a
 // stand-in with sample apps so the launcher also runs in a desktop browser while it's being built.
 import { useSyncExternalStore } from 'react';
 import { shade, type CalEvent } from './logic.ts';
@@ -99,7 +99,7 @@ type Bridge = {
   deletePhoto(id: string): void;
 };
 
-const host = (window as unknown as { ClassroomHome?: Bridge }).ClassroomHome;
+const host = (window as unknown as { IFTV?: Bridge }).IFTV;
 export const isNative = !!host;
 
 // Sample data for the browser preview; the display never uses it.

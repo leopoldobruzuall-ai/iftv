@@ -1,6 +1,6 @@
 // Draws a widget designed in Infly (iPhone) from its design JSON: clock, text, countdown or photo,
 // with the design's colors, font, weight, text size, position, padding, sheen, frame and shadow.
-// The same rules as Classroom Home's native InflyWidgetView. Photos stay on the iPhone, so only
+// The same rules as IFTV's native InflyWidgetView. Photos stay on the iPhone, so only
 // Infly's bundled sample photos can be shown.
 import type { CSSProperties } from 'react';
 import bloom from './assets/photos/sample-bloom.jpg';

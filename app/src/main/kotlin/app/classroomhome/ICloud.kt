@@ -60,7 +60,7 @@ class ICloud(email: String, password: String) {
             s.startHandshake()
             val body = "<?xml version=\"1.0\" encoding=\"utf-8\"?>$xml".toByteArray()
             s.outputStream.write(
-                ("$method ${url.file.ifEmpty { "/" }} HTTP/1.1\r\nHost: ${url.host}\r\nAuthorization: $auth\r\nDepth: $depth\r\nUser-Agent: ClassroomHome\r\n" +
+                ("$method ${url.file.ifEmpty { "/" }} HTTP/1.1\r\nHost: ${url.host}\r\nAuthorization: $auth\r\nDepth: $depth\r\nUser-Agent: IFTV\r\n" +
                     "Content-Type: application/xml; charset=utf-8\r\nContent-Length: ${body.size}\r\nConnection: close\r\n\r\n").toByteArray() + body,
             )
             val answer = readHttp(s.inputStream)

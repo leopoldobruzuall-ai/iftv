@@ -1,8 +1,8 @@
-# Classroom Home's page
+# IFTV's page
 
-Everything Classroom Home shows, in two pages that share one saved state:
+Everything IFTV shows, in two pages that share one saved state:
 
-- **`index.html`: Home**, with search, Control Center, Settings and Standby. On the display it runs inside `TvHomeActivity`, which lists and opens the real apps through a small bridge (`window.ClassroomHome`).
+- **`index.html`: Home**, with search, Control Center, Settings and Standby. On the display it runs inside `TvHomeActivity`, which lists and opens the real apps through a small bridge (`window.IFTV`).
 - **`wallpapers.html`: Infly Engine**, the wallpaper app behind its own icon.
 
 Both also run in a desktop browser, where `src/native.ts` stands in with sample apps and events.

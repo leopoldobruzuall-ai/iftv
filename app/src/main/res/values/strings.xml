@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Classroom Home</string>
+    <string name="app_name">IFTV</string>
 
     <!-- Header -->
     <string name="search_hint">Search apps and the web</string>
     <string name="clear_search">Clear search</string>
-    <string name="settings">Classroom Home settings</string>
+    <string name="settings">IFTV settings</string>
     <string name="open_original_short">Open the original home screen</string>
 
     <!-- Sections -->
@@ -77,16 +77,16 @@
 
     <!-- Home screen setup -->
     <string name="home_setup">Home screen</string>
-    <string name="home_setup_message">Make Classroom Home the screen the Home button opens?\n\nAndroid will ask you to confirm. To switch back later, open this menu and choose “Stop using as Home”. The Home button then opens the display’s original home screen again.</string>
+    <string name="home_setup_message">Make IFTV the screen the Home button opens?\n\nAndroid will ask you to confirm. To switch back later, open this menu and choose “Stop using as Home”. The Home button then opens the display’s original home screen again.</string>
     <string name="use_as_home">Use as Home</string>
-    <string name="home_is_default">Classroom Home is the Home screen.\n\n“Stop using as Home” returns the Home button to the display’s original home screen.</string>
-    <string name="home_enabled_not_default">Classroom Home can be the Home screen, but it isn’t the default yet. Choose it as the Home app, or press the Home button and pick Classroom Home.\n\n“Stop using as Home” removes it from the choices.</string>
+    <string name="home_is_default">IFTV is the Home screen.\n\n“Stop using as Home” returns the Home button to the display’s original home screen.</string>
+    <string name="home_enabled_not_default">IFTV can be the Home screen, but it isn’t the default yet. Choose it as the Home app, or press the Home button and pick IFTV.\n\n“Stop using as Home” removes it from the choices.</string>
     <string name="choose_home_app">Choose Home app</string>
     <string name="stop_using_as_home">Stop using as Home</string>
     <string name="home_restored">The Home button opens the original home screen again.</string>
-    <string name="home_now_default">Classroom Home is now the Home screen.</string>
+    <string name="home_now_default">IFTV is now the Home screen.</string>
     <string name="home_not_changed">The Home screen didn’t change.</string>
-    <string name="home_manual">This display doesn’t offer a Home app setting.\n\nPress the Home button. If Android asks which app to use, choose Classroom Home, then Always. If it doesn’t ask, the display’s management settings keep its own home screen; Classroom Home still works as a regular app.</string>
+    <string name="home_manual">This display doesn’t offer a Home app setting.\n\nPress the Home button. If Android asks which app to use, choose IFTV, then Always. If it doesn’t ask, the display’s management settings keep its own home screen; IFTV still works as a regular app.</string>
 
     <!-- App catalog -->
     <string name="status_installed">Installed</string>
@@ -99,13 +99,13 @@
     <string name="action_web">Open web version</string>
     <string name="needs_browser">Downloading it needs a web browser, and none is installed.</string>
     <string name="not_supported_reason">No compatible app store is installed here, and the developer doesn’t offer a direct download.</string>
-    <string name="catalog_footer">Classroom Home never installs apps by itself. A store or Android’s own installer asks you to approve each install, and your school’s device policy may block installs. Being listed doesn’t mean an app works on this display. Links were checked in November 2026 and can change.</string>
+    <string name="catalog_footer">IFTV never installs apps by itself. A store or Android’s own installer asks you to approve each install, and your school’s device policy may block installs. Being listed doesn’t mean an app works on this display. Links were checked in November 2026 and can change.</string>
 
     <!-- About -->
     <string name="yes">Yes</string>
     <string name="no">No</string>
     <string name="none">none found</string>
-    <string name="about_text">Version %1$s\n\nThis display\n• %2$s, Android %3$s (API %4$d)\n• Screen: %5$d × %6$d pixels, %7$d dpi (%8$d × %9$d dp)\n• Processor: %10$s\n• Google Play services: %11$s\n• App stores: %12$s\n• Web browsers: %13$s\n• Classroom Home is the Home screen: %14$s\n\nPrivacy\nNo accounts, ads, analytics or tracking. It only uses the internet for calendars you add, and only answers devices on your own network while Apple Devices is on in Settings. Apps and websites it opens follow their own policies.\n\nUsing it\n• Press and hold, or right-click, a tile to add it to Favorites, move it or remove it.\n• With a keyboard or the remote: arrow keys move, Enter opens, Menu shows a tile’s options. Start typing to search.\n• Back closes search, then scrolls to the top.\n\nLimits\nThe floating toolbar, screen-sharing receivers and on-screen annotation belong to the display’s own system software. They appear here only when they’re installed as regular apps; otherwise use the display’s toolbar or remote. To get the original home screen back, choose “Stop using as Home” or uninstall Classroom Home.</string>
+    <string name="about_text">Version %1$s\n\nThis display\n• %2$s, Android %3$s (API %4$d)\n• Screen: %5$d × %6$d pixels, %7$d dpi (%8$d × %9$d dp)\n• Processor: %10$s\n• Google Play services: %11$s\n• App stores: %12$s\n• Web browsers: %13$s\n• IFTV is the Home screen: %14$s\n\nPrivacy\nNo accounts, ads, analytics or tracking. It only uses the internet for calendars you add, and only answers devices on your own network while Apple Devices is on in Settings. Apps and websites it opens follow their own policies.\n\nUsing it\n• Press and hold, or right-click, a tile to add it to Favorites, move it or remove it.\n• With a keyboard or the remote: arrow keys move, Enter opens, Menu shows a tile’s options. Start typing to search.\n• Back closes search, then scrolls to the top.\n\nLimits\nThe floating toolbar, screen-sharing receivers and on-screen annotation belong to the display’s own system software. They appear here only when they’re installed as regular apps; otherwise use the display’s toolbar or remote. To get the original home screen back, choose “Stop using as Home” or uninstall IFTV.</string>
 
     <!-- Widgets and Edit Home Screen -->
     <string name="widgets">Widgets</string>
@@ -126,7 +126,7 @@
     <string name="replace_code">Replace design code</string>
     <string name="remove_widget">Remove widget</string>
     <string name="add">Add</string>
-    <string name="infly_message">Infly runs on iPhone. In Infly, copy a design’s widget code, send it to this display (for example in an email or a shared doc), copy it here and paste it below. Classroom Home draws the design itself; photos stay on the iPhone, except Infly’s sample photos.</string>
+    <string name="infly_message">Infly runs on iPhone. In Infly, copy a design’s widget code, send it to this display (for example in an email or a shared doc), copy it here and paste it below. IFTV draws the design itself; photos stay on the iPhone, except Infly’s sample photos.</string>
     <string name="infly_bad">That isn’t an Infly widget code. Codes start with INFLY1:</string>
     <string name="gradient">Gradient</string>
     <string name="infly_engine">Infly Engine</string>

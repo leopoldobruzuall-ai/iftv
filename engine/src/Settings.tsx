@@ -252,14 +252,14 @@ function SystemPane({ snap, onCatalog }: { snap: Snapshot; onCatalog: () => void
   return (
     <>
       <Group title="Home button" footer={home.isDefault ? '“Stop Using as Home” gives the Home button back to the display’s original home screen.' : 'Android asks you to confirm. You can change back at any time.'}>
-        <Row label="Classroom Home is the Home screen" value={home.isDefault ? 'Yes' : home.alias ? 'Not chosen yet' : 'No'} />
+        <Row label="IFTV is the Home screen" value={home.isDefault ? 'Yes' : home.alias ? 'Not chosen yet' : 'No'} />
         {home.alias ? <Row label="Choose the Home App" onClick={chooseHome} /> : <Row label="Use as Home" onClick={useAsHome} />}
         {home.alias && <Row label="Stop Using as Home" danger onClick={() => { stopUsingAsHome(); toast('The Home button opens the original home screen again.'); }} />}
       </Group>
       <Group title="Android">
         {snap.settings && <Row label="Android Settings" detail="Wi‑Fi, apps, storage and updates" onClick={() => launch('settings', snap.settings!.label)} />}
         {snap.homes.map((h) => <Row key={h.key} label={h.label} detail="The display’s original home screen" onClick={() => launch(`home:${h.key}`, h.label)} />)}
-        <Row label="Classic Home" detail="Classroom Home’s simple backup screen" onClick={openClassic} />
+        <Row label="Classic Home" detail="IFTV’s simple backup screen" onClick={openClassic} />
       </Group>
       <Group><Row label="App Catalog" detail="Classroom apps that can work on this display" onClick={onCatalog} /></Group>
     </>
@@ -269,20 +269,20 @@ function SystemPane({ snap, onCatalog }: { snap: Snapshot; onCatalog: () => void
 function AboutPane({ snap, ask }: { snap: Snapshot; ask: Ask }) {
   return (
     <>
-      <Group footer="No accounts, ads or tracking. Classroom Home only uses the internet for the calendars you add, and only answers devices on your own network while Apple Devices is on.">
-        <Row label="Classroom Home" value={snap.version} />
+      <Group footer="No accounts, ads or tracking. IFTV only uses the internet for the calendars you add, and only answers devices on your own network while Apple Devices is on.">
+        <Row label="IFTV" value={snap.version} />
         <Row label="This display" value={snap.device} />
         <Row label="App stores" value={snap.apps.filter((a) => a.store).map((a) => a.label).join(', ') || 'None'} />
         <Row label="Google Play services" value={snap.hasPlayServices ? 'Yes' : 'No'} />
         {!isNative && <Row label="Preview" value="Sample apps and events" />}
       </Group>
       <Group title="Open source" footer="Not made by or connected with Apple. The icons, wallpapers and glass were made for this app.">
-        <Row label="Classroom Home" value="MIT License" />
+        <Row label="IFTV" value="MIT License" />
         <Row label="Inter typeface" value="SIL Open Font License" />
         <Row label="React" value="MIT License" />
       </Group>
       <Group>
-        <Row label="Reset Everything" danger onClick={() => ask({ title: 'Reset Classroom Home?', text: 'The Dock, widgets, websites, wallpaper and Standby go back to how they started. Calendars and linked devices stay.', action: 'Reset', run: resetAll })} />
+        <Row label="Reset Everything" danger onClick={() => ask({ title: 'Reset IFTV?', text: 'The Dock, widgets, websites, wallpaper and Standby go back to how they started. Calendars and linked devices stay.', action: 'Reset', run: resetAll })} />
       </Group>
     </>
   );

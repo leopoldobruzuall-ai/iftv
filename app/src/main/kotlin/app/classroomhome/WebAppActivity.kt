@@ -14,7 +14,7 @@ import android.webkit.WebViewClient
 import java.io.ByteArrayInputStream
 import java.io.IOException
 
-/** Bundled web apps are served from assets on a private https origin: `<dir>.classroomhome.app`. */
+/** Keep this address: saved settings belong to it. Bundled web apps are served from assets on a private https origin: `<dir>.classroomhome.app`. */
 internal fun webHost(dir: String) = "$dir.classroomhome.app"
 
 internal fun emptyResponse() = WebResourceResponse("text/plain", "utf-8", ByteArrayInputStream(ByteArray(0)))
@@ -43,7 +43,7 @@ private fun mime(path: String) = when (path.substringAfterLast('.').lowercase())
 /**
  * Runs a web app bundled in the APK (Gradient, or Infly Engine's wallpaper picker) fully offline.
  * Module scripts and localStorage don't work from file:// URLs, so files come from assets on a
- * private https origin per app. Infly Engine shares its origin with Classroom Home's home screen,
+ * private https origin per app. Infly Engine shares its origin with IFTV's home screen,
  * so the wallpaper chosen there is the one the home screen shows.
  */
 class WebAppActivity : Activity() {

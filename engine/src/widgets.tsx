@@ -1,4 +1,4 @@
-// Classroom Home's widgets, drawn after Apple's: Clock, Calendar, Up Next, Reminders, World Clock,
+// IFTV's widgets, drawn after Apple's: Clock, Calendar, Up Next, Reminders, World Clock,
 // Countdown and Timer, Photos, Digital Clock, Notes, Announcement and Infly designs. Plus the
 // iOS-style widget gallery and the Edit Widget sheet.
 import { useEffect, useRef, useState, type CSSProperties, type Dispatch, type ReactNode, type SetStateAction } from 'react';

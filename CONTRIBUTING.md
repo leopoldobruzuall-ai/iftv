@@ -2,7 +2,7 @@
 
 Bug reports, fixes and small features are welcome. For anything large, open an issue first.
 
-**Reporting a bug:** say which display you have, its Android and Android System WebView versions, the Classroom Home version, and what you did. Leave out school names, network addresses and calendar links.
+**Reporting a bug:** say which display you have, its Android and Android System WebView versions, the IFTV version, and what you did. Leave out school names, network addresses and calendar links.
 
 **Changing the code**
 

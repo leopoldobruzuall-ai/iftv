@@ -163,7 +163,7 @@ internal class Calendars(context: Context, private val changed: () -> Unit) {
         val c = URL(link).openConnection() as HttpURLConnection
         c.connectTimeout = 12_000
         c.readTimeout = 25_000
-        c.setRequestProperty("User-Agent", "ClassroomHome")
+        c.setRequestProperty("User-Agent", "IFTV")
         c.setRequestProperty("Accept", "text/calendar, */*;q=0.5")
         try {
             if (c.responseCode == 404 || c.responseCode == 410) throw DavError("That calendar isn’t shared any more. Turn on Public Calendar again and copy the new link.")
@@ -180,7 +180,7 @@ internal class Calendars(context: Context, private val changed: () -> Unit) {
     }
 
     private fun explain(e: Exception, what: String): String {
-        Log.w("ClassroomHome", "calendar: ${e.javaClass.simpleName}: ${e.message}")
+        Log.w("IFTV", "calendar: ${e.javaClass.simpleName}: ${e.message}")
         return when (e) {
             is DavError -> e.message.orEmpty()
             is UnknownHostException -> "This display can’t reach the internet right now."

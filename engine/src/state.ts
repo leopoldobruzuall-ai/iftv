@@ -1,4 +1,4 @@
-// The saved shape of Classroom Home's launcher and Infly Engine (they share one store), its
+// The saved shape of IFTV's launcher and Infly Engine (they share one store), its
 // defaults, and validation of whatever comes back from storage.
 import { sortAgenda, type AgendaItem } from './logic.ts';
 

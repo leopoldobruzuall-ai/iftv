@@ -1,4 +1,4 @@
-/* Classroom Home. Every size is in rem, and 1rem is 1/80 of the screen's width, so the page looks the
+/* IFTV. Every size is in rem, and 1rem is 1/80 of the screen's width, so the page looks the
    same on a 1080p projector and a 4K board. Glass itself is painted by glass.ts on the canvas behind.
    The display's browser is Chromium 83 to 89: no flex gap, aspect-ratio, inset, :has or :focus-visible. */
 
