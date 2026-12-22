@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Four rounded tiles inside the 66dp safe zone of a 108dp adaptive icon. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FF6EA8FF" android:pathData="M39.5,35h8a4.5,4.5 0 0 1 4.5,4.5v8a4.5,4.5 0 0 1 -4.5,4.5h-8a4.5,4.5 0 0 1 -4.5,-4.5v-8a4.5,4.5 0 0 1 4.5,-4.5z" />
+    <path android:fillColor="#E6FFFFFF" android:pathData="M60.5,35h8a4.5,4.5 0 0 1 4.5,4.5v8a4.5,4.5 0 0 1 -4.5,4.5h-8a4.5,4.5 0 0 1 -4.5,-4.5v-8a4.5,4.5 0 0 1 4.5,-4.5z" />
+    <path android:fillColor="#B3FFFFFF" android:pathData="M39.5,56h8a4.5,4.5 0 0 1 4.5,4.5v8a4.5,4.5 0 0 1 -4.5,4.5h-8a4.5,4.5 0 0 1 -4.5,-4.5v-8a4.5,4.5 0 0 1 4.5,-4.5z" />
+    <path android:fillColor="#80FFFFFF" android:pathData="M60.5,56h8a4.5,4.5 0 0 1 4.5,4.5v8a4.5,4.5 0 0 1 -4.5,4.5h-8a4.5,4.5 0 0 1 -4.5,-4.5v-8a4.5,4.5 0 0 1 4.5,-4.5z" />
+</vector>

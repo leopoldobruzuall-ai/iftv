@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lift on focus (remote/keyboard), press-in on touch. Short property animations only, so the board stays quick. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <set>
+            <objectAnimator android:duration="80" android:propertyName="scaleX" android:valueTo="0.96" android:valueType="floatType" />
+            <objectAnimator android:duration="80" android:propertyName="scaleY" android:valueTo="0.96" android:valueType="floatType" />
+        </set>
+    </item>
+    <item android:state_focused="true">
+        <set>
+            <objectAnimator android:duration="320" android:interpolator="@android:anim/overshoot_interpolator" android:propertyName="scaleX" android:valueTo="1.09" android:valueType="floatType" />
+            <objectAnimator android:duration="320" android:interpolator="@android:anim/overshoot_interpolator" android:propertyName="scaleY" android:valueTo="1.09" android:valueType="floatType" />
+        </set>
+    </item>
+    <item>
+        <set>
+            <objectAnimator android:duration="380" android:interpolator="@android:anim/overshoot_interpolator" android:propertyName="scaleX" android:valueTo="1" android:valueType="floatType" />
+            <objectAnimator android:duration="380" android:interpolator="@android:anim/overshoot_interpolator" android:propertyName="scaleY" android:valueTo="1" android:valueType="floatType" />
+        </set>
+    </item>
+</selector>

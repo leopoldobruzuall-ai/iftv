@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ~1920dp-wide screens, e.g. 1080p at 160 dpi or 4K at 320 dpi. -->
+<resources>
+    <dimen name="page_padding">72dp</dimen>
+    <dimen name="header_top">40dp</dimen>
+    <dimen name="section_gap">26dp</dimen>
+    <dimen name="row_padding">18dp</dimen>
+    <dimen name="tile_width">212dp</dimen>
+    <dimen name="tile_card_height">138dp</dimen>
+    <dimen name="tile_icon">82dp</dimen>
+    <dimen name="tile_gap">28dp</dimen>
+    <dimen name="tile_label_gap">14dp</dimen>
+    <dimen name="card_radius">28dp</dimen>
+    <dimen name="header_button">72dp</dimen>
+    <dimen name="search_width">460dp</dimen>
+    <dimen name="tile_label">20sp</dimen>
+    <dimen name="badge_text">13sp</dimen>
+    <dimen name="section_title">26sp</dimen>
+    <dimen name="section_note">17sp</dimen>
+    <dimen name="clock">72sp</dimen>
+    <dimen name="date">23sp</dimen>
+    <dimen name="search_text">21sp</dimen>
+    <dimen name="widget_height">228dp</dimen>
+    <dimen name="widget_radius">36dp</dimen>
+    <dimen name="widget_big_text">58sp</dimen>
+    <dimen name="widget_note_text">22sp</dimen>
+    <dimen name="glare_size">200dp</dimen>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#070A14</color>
+    <color name="text">#F4F6FB</color>
+    <color name="text_secondary">#A9B2C6</color>
+    <color name="accent">#6EA8FF</color>
+    <color name="warning">#FFB65C</color>
+    <color name="status_installed">#1F9D5C</color>
+    <color name="status_available">#2F6FE0</color>
+    <color name="status_unsupported">#5B6271</color>
+    <color name="launcher_background">#0E1733</color>
+    <color name="engine_icon_background">#3A3FD6</color>
+</resources>

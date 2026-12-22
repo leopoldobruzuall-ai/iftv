@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Android 15+ would otherwise draw the app under the system bars; this launcher doesn't handle insets. -->
+    <style name="Theme.Home" parent="Base.Theme.Home">
+        <item name="android:windowOptOutEdgeToEdgeEnforcement">true</item>
+    </style>
+</resources>

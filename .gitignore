@@ -1,0 +1,14 @@
+.gradle/
+.kotlin/
+build/
+local.properties
+.idea/
+*.iml
+# Signing key: never commit it, but back it up. Updates must be signed with the same key.
+keystore.properties
+*.jks
+dist/
+node_modules/
+.DS_Store
+# Built from engine/ by `npm run bundle`
+app/src/main/assets/engine/

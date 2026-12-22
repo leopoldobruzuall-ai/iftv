@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wallpaper, a dimming scrim, then one vertical scroll: header, four horizontal rows, the All apps grid. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/wallpaper"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:importantForAccessibility="no"
+        android:scaleType="centerCrop" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/scrim" />
+
+    <ScrollView
+        android:id="@+id/scroll"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:fillViewport="true"
+        android:scrollbarStyle="outsideOverlay">
+
+        <LinearLayout
+            android:id="@+id/content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:orientation="vertical"
+            android:paddingBottom="@dimen/page_padding">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingHorizontal="@dimen/page_padding"
+                android:paddingTop="@dimen/header_top"
+                android:paddingBottom="@dimen/header_bottom">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextClock
+                        android:id="@+id/clock"
+                        style="@style/Clock"
+                        android:format12Hour="h:mm"
+                        android:format24Hour="HH:mm" />
+
+                    <TextClock
+                        android:id="@+id/date"
+                        style="@style/Date" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/search_pill"
+                    style="@style/SearchPill"
+                    android:text="@string/search_hint" />
+
+                <LinearLayout
+                    android:id="@+id/search_box"
+                    style="@style/SearchBox"
+                    android:visibility="gone">
+
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_search" />
+
+                    <EditText
+                        android:id="@+id/search"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_marginStart="12dp"
+                        android:layout_weight="1"
+                        android:background="@null"
+                        android:hint="@string/search_hint"
+                        android:imeOptions="actionSearch|flagNoExtractUi"
+                        android:importantForAutofill="no"
+                        android:inputType="text"
+                        android:maxLines="1"
+                        android:textColor="@color/text"
+                        android:textColorHint="@color/text_secondary"
+                        android:textSize="@dimen/search_text" />
+
+                    <ImageButton
+                        android:id="@+id/clear_search"
+                        android:layout_width="@dimen/header_button"
+                        android:layout_height="match_parent"
+                        android:background="@drawable/round_button"
+                        android:contentDescription="@string/clear_search"
+                        android:src="@drawable/ic_close" />
+                </LinearLayout>
+
+                <!-- Edit Home Screen controls, like the iPhone's "+" and "Done" -->
+                <LinearLayout
+                    android:id="@+id/edit_bar"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:visibility="gone">
+
+                    <TextView
+                        android:id="@+id/edit_add"
+                        style="@style/EditPill"
+                        android:text="@string/add_widget_plus" />
+
+                    <TextView
+                        android:id="@+id/edit_done"
+                        style="@style/EditPill"
+                        android:fontFamily="sans-serif-medium"
+                        android:text="@string/done" />
+                </LinearLayout>
+
+                <ImageButton
+                    android:id="@+id/home_button"
+                    style="@style/HeaderButton"
+                    android:contentDescription="@string/open_original_short"
+                    android:src="@drawable/ic_home"
+                    android:visibility="gone" />
+
+                <ImageButton
+                    android:id="@+id/settings_button"
+                    style="@style/HeaderButton"
+                    android:contentDescription="@string/settings"
+                    android:src="@drawable/ic_settings" />
+            </LinearLayout>
+
+            <include
+                android:id="@+id/widgets"
+                layout="@layout/section" />
+
+            <include
+                android:id="@+id/favorites"
+                layout="@layout/section" />
+
+            <include
+                android:id="@+id/tools"
+                layout="@layout/section" />
+
+            <include
+                android:id="@+id/media"
+                layout="@layout/section" />
+
+            <include
+                android:id="@+id/store"
+                layout="@layout/section" />
+
+            <TextView
+                android:id="@+id/grid_title"
+                style="@style/SectionTitle"
+                android:text="@string/all_apps" />
+
+            <TextView
+                android:id="@+id/grid_note"
+                style="@style/SectionNote"
+                android:visibility="gone" />
+
+            <LinearLayout
+                android:id="@+id/grid"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:clipChildren="false"
+                android:clipToPadding="false"
+                android:orientation="vertical"
+                android:paddingHorizontal="@dimen/page_padding"
+                android:paddingTop="@dimen/row_padding" />
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

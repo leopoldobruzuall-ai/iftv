@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Frosted card: white ring when focused (remote/keyboard), lighter when pressed or hovered. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_focused="true">
+        <shape>
+            <corners android:radius="@dimen/card_radius" />
+            <gradient android:angle="270" android:endColor="#2EFFFFFF" android:startColor="#52FFFFFF" />
+            <stroke android:width="3dp" android:color="#FFFFFFFF" />
+        </shape>
+    </item>
+    <item android:state_pressed="true">
+        <shape>
+            <corners android:radius="@dimen/card_radius" />
+            <gradient android:angle="270" android:endColor="#24FFFFFF" android:startColor="#42FFFFFF" />
+            <stroke android:width="1dp" android:color="#40FFFFFF" />
+        </shape>
+    </item>
+    <item android:state_hovered="true">
+        <shape>
+            <corners android:radius="@dimen/card_radius" />
+            <gradient android:angle="270" android:endColor="#1FFFFFFF" android:startColor="#3DFFFFFF" />
+            <stroke android:width="1dp" android:color="#40FFFFFF" />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <corners android:radius="@dimen/card_radius" />
+            <gradient android:angle="270" android:endColor="#12FFFFFF" android:startColor="#29FFFFFF" />
+            <stroke android:width="1dp" android:color="#1FFFFFFF" />
+        </shape>
+    </item>
+</selector>

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0a0b14">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Classroom">
+  <title>Classroom Remote</title>
+  <link rel="apple-touch-icon" href="icon.png">
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <svg hidden>
+    <g id="i-back"><path d="M15 5l-7 7 7 7"/></g>
+    <g id="i-home"><rect x="3" y="5" width="18" height="12" rx="2.6"/><path d="M8.5 20.5h7"/></g>
+    <g id="i-more"><circle cx="5.5" cy="12" r="1.1"/><circle cx="12" cy="12" r="1.1"/><circle cx="18.5" cy="12" r="1.1"/></g>
+    <g id="i-search"><circle cx="10.8" cy="10.8" r="6.3"/><path d="M15.6 15.6L20.5 20.5"/></g>
+    <g id="i-remote"><rect x="7" y="2.5" width="10" height="19" rx="3.6"/><circle cx="12" cy="8.2" r="2.3"/><path d="M12 14.5v2.5"/></g>
+    <g id="i-send"><path d="M12 15.5V3.5M7.5 7.5L12 3l4.5 4.5M5 11.5v6.3A2.7 2.7 0 007.7 20.5h8.6a2.7 2.7 0 002.7-2.7v-6.3"/></g>
+    <g id="i-timer"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 13.5V9.3M9.5 2.8h5"/></g>
+  </svg>
+
+  <main id="join" hidden>
+    <img src="icon.png" alt="" width="84" height="84">
+    <h1 id="join-title">Link this device</h1>
+    <p id="join-text"></p>
+    <label class="field" id="join-name"><span>This device’s name</span><input id="name" maxlength="30" autocomplete="off"></label>
+    <p id="digits" hidden></p>
+    <button class="main" id="join-go">Connect</button>
+  </main>
+
+  <div id="app" hidden>
+    <header><h1 id="display">Classroom Home</h1><p id="state" role="status"></p></header>
+
+    <section id="remote" role="tabpanel" aria-label="Remote">
+      <div id="pad" role="button" tabindex="0" aria-label="Touch surface. Swipe to move, tap to open, hold for options."><i class="ring"></i><p>Swipe to move, tap to open</p></div>
+      <div class="keys">
+        <button data-key="back" aria-label="Back"><svg viewBox="0 0 24 24"><use href="#i-back"/></svg></button>
+        <button data-key="home" aria-label="Home"><svg viewBox="0 0 24 24"><use href="#i-home"/></svg></button>
+        <button data-key="menu" aria-label="Options"><svg viewBox="0 0 24 24"><use href="#i-more"/></svg></button>
+        <button id="find" aria-label="Search the display"><svg viewBox="0 0 24 24"><use href="#i-search"/></svg></button>
+      </div>
+      <form class="card" id="search" hidden><label class="field"><span>Search the display</span><input name="text" enterkeyhint="search" autocomplete="off" maxlength="120"></label></form>
+    </section>
+
+    <section id="send" role="tabpanel" aria-label="Send" hidden>
+      <form class="card" data-type="open"><h2>Website</h2><label class="field"><span>Address</span><input name="url" inputmode="url" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="example.com" maxlength="2000" required></label><button class="main">Open on Display</button></form>
+      <form class="card" data-type="message"><h2>Message</h2><label class="field"><span>Title</span><input name="title" maxlength="60" placeholder="Line up at the door" required></label><label class="field"><span>Details</span><textarea name="text" rows="2" maxlength="240"></textarea></label><button class="main">Show</button></form>
+      <div class="card"><h2>Photo</h2><p>It’s kept on the display as a wallpaper you can pick. Its location and other details aren’t sent.</p><label class="main" id="photo"><span>Choose a Photo</span><input type="file" accept="image/*"></label></div>
+      <form class="card" data-type="calendar"><h2>Calendar</h2><p>In Calendar, tap Calendars, then ⓘ beside one. Turn on Public Calendar, tap Share Link, then Copy.</p><label class="field"><span>Name</span><input name="name" maxlength="40" placeholder="School"></label><label class="field"><span>Link</span><input name="url" inputmode="url" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="webcal://" maxlength="2000" required></label><button class="main">Add to Display</button></form>
+    </section>
+
+    <section id="class" role="tabpanel" aria-label="Class" hidden>
+      <div class="card"><h2>Class timer</h2><div class="chips" id="minutes"></div></div>
+      <div class="card"><h2>Standby</h2><p>A clock, today’s plan or photos while the display waits.</p><div class="pair"><button class="main" data-standby="on">Start</button><button class="main quiet" data-standby="off">Stop</button></div></div>
+      <p class="note">This page’s address is the key for this device, so don’t share it. What you send isn’t encrypted: anyone on the same Wi‑Fi could read it.</p>
+    </section>
+
+    <p id="toast" role="status" aria-live="polite"></p>
+    <nav role="tablist">
+      <button role="tab" data-tab="remote"><svg viewBox="0 0 24 24"><use href="#i-remote"/></svg>Remote</button>
+      <button role="tab" data-tab="send"><svg viewBox="0 0 24 24"><use href="#i-send"/></svg>Send</button>
+      <button role="tab" data-tab="class"><svg viewBox="0 0 24 24"><use href="#i-timer"/></svg>Class</button>
+    </nav>
+  </div>
+  <script type="module" src="remote.js"></script>
+</body>
+</html>

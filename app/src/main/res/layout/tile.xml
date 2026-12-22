@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One tile: a rounded card that lifts when focused by the remote or keyboard, with its label below. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="@dimen/tile_width"
+    android:layout_height="wrap_content"
+    android:layout_marginEnd="@dimen/tile_gap"
+    android:layout_marginBottom="@dimen/tile_gap"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:defaultFocusHighlightEnabled="false"
+    android:focusable="true"
+    android:orientation="vertical">
+
+    <FrameLayout
+        android:id="@+id/card"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/tile_card_height"
+        android:background="@drawable/tile_card"
+        android:duplicateParentState="true"
+        android:stateListAnimator="@animator/tile_lift">
+
+        <ImageView
+            android:id="@+id/icon"
+            android:layout_width="@dimen/tile_icon"
+            android:layout_height="@dimen/tile_icon"
+            android:layout_gravity="center"
+            android:importantForAccessibility="no" />
+
+        <TextView
+            android:id="@+id/badge"
+            style="@style/Badge"
+            android:importantForAccessibility="no"
+            android:visibility="gone" />
+
+        <!-- Light that follows the finger while the tile tilts -->
+        <View
+            android:id="@+id/glare"
+            android:layout_width="@dimen/glare_size"
+            android:layout_height="@dimen/glare_size"
+            android:alpha="0"
+            android:background="@drawable/glare"
+            android:importantForAccessibility="no" />
+
+        <include layout="@layout/remove_badge" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/label"
+        style="@style/TileLabel"
+        android:importantForAccessibility="no" />
+</LinearLayout>
